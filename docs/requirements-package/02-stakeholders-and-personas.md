@@ -1,4 +1,6 @@
-# User Persona
+# Stakeholders and Personas
+
+The employee record maintainer is the identified user stakeholder for this release. Other stakeholders and their responsibilities have not yet been identified.
 
 ## Persona: Employee record maintainer
 

@@ -1,5 +1,7 @@
 # Employee list — requirements
 
-This branch contains only the approved requirements package.
+This branch contains the requirements package. Newly added summaries, journeys,
+traceability, risks, and glossary entries are derived from the existing
+requirements and should be reviewed before approval.
 
-See [`docs/`](docs/README.md).
+See the [requirements package](docs/requirements-package/).

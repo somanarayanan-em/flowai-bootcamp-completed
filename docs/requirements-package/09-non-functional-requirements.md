@@ -22,7 +22,7 @@ More than one user may maintain the list at the same time. Concurrent changes sh
 
 ## NFR-6: Access control
 
-Only users authorized to use the tool shall reach the employee list. Authorization itself is handled outside this capability, and all authorized users have the same rights (see `03-user-access.md`).
+Only users authorized to use the tool shall reach the employee list. Authorization itself is handled outside this capability, and all authorized users have the same rights (see [Permissions and Access Control](08-permissions-and-access-control.md)).
 
 ## NFR-7: Handling of personal data
 

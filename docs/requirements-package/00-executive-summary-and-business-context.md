@@ -1,4 +1,4 @@
-# Executive Summary
+# Executive Summary and Business Context
 
 Organizations need a reliable way to keep a current list of employees and whether each person is active or inactive. Incorrect or outdated records create confusion in day-to-day work—who is still with the organization, who should be included in processes, and who should not.
 

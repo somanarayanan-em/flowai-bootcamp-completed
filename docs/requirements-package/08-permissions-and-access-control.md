@@ -1,4 +1,4 @@
-# User Access
+# Permissions and Access Control
 
 ## Access principle
 
