@@ -1,7 +1,7 @@
 # Testing Strategy
 
 **Status:** Draft  
-**Source:** `docs/requirements-package/09-acceptance-criteria.md`, [06-api-design.md](06-api-design.md), [07-business-logic.md](07-business-logic.md), [05-backend-design.md](05-backend-design.md)
+**Source:** `docs/requirements-package/09-acceptance-criteria.md`, [06-api-design.md](06-api-design.md), [16-business-logic.md](16-business-logic.md), [04-backend-design.md](04-backend-design.md)
 
 ## Purpose
 
@@ -20,9 +20,9 @@ Out of scope for tests: delete, bulk import/export, search/sort/filter/paging, r
 
 ## Backend approach
 
-- **Runner:** pytest **9.1.1** (see [02-tech-stack.md](02-tech-stack.md)).
+- **Runner:** pytest **9.1.1** (see [01-technology-stack.md](01-technology-stack.md)).
 - **HTTP:** Flask test client against the same routes as [06-api-design.md](06-api-design.md).
-- **Store:** a temporary SQLite file with the employee table from [04-db-design.md](04-db-design.md). Not an in-memory-only list as the system of record.
+- **Store:** a temporary SQLite file with the employee table from [05-database-design.md](05-database-design.md). Not an in-memory-only list as the system of record.
 - Each create, edit, activate, and deactivate is one write. Success only after commit.
 
 ## Backend catalog
@@ -53,7 +53,7 @@ Out of scope for tests: delete, bulk import/export, search/sort/filter/paging, r
 |---------|------------------|
 | Rejected change not saved (BR-8) | After a failed create or edit, `GET /employees` is unchanged |
 | Persist after restart (NFR-4) | Successful write; new Flask client on the same SQLite file still returns the row |
-| Concurrent writes do not corrupt a record (NFR-5) | Two overlapping writes; no half-written row. Sequential overlapping requests are enough. No extra product (no merge UI). |
+| Concurrent use (NFR-5) | The concurrency mechanism and test are not yet defined. Verification must exercise genuinely overlapping requests and stale edits, and check both atomic writes and that saved changes are not silently discarded. See [Risks and Open Questions](15-risks-assumptions-and-open-questions.md). |
 
 ## Frontend (later)
 
@@ -67,10 +67,10 @@ Delete, bulk import/export, search, sort, filter, paging, roles, approvals, audi
 
 ## Related design documents
 
-- [08-frontend-design.md](08-frontend-design.md)
+- [03-frontend-design.md](03-frontend-design.md)
 - [06-api-design.md](06-api-design.md)
-- [07-business-logic.md](07-business-logic.md)
-- [02-tech-stack.md](02-tech-stack.md)
+- [16-business-logic.md](16-business-logic.md)
+- [01-technology-stack.md](01-technology-stack.md)
 
 ## Traceability
 

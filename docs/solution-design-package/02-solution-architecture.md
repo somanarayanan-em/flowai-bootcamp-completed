@@ -127,7 +127,7 @@ No other resources.
 | NFR-2 Scale | Hundreds of rows on one page. No paging, search, or filter in this architecture. Flask returns the full list; React renders the full table. |
 | NFR-3 Responsiveness | Three-tier path is short: page → one Flask request → one SQLite read or write. Target: list load and each maintenance action feel immediate (a few seconds at most). |
 | NFR-4 Durability | SQLite is the system of record. Flask commits before returning success. Restarting Flask or the browser does not reset the list. |
-| NFR-5 Concurrent use | Multiple browsers may call Flask at once. Each create/edit/activate/deactivate is one atomic SQLite transaction so a record cannot be half-written. A response of success is only sent after commit, so a saved change is not silently dropped. No merge or undo UI (out of scope). |
+| NFR-5 Concurrent use | Multiple browsers may call Flask at once. Atomic transactions prevent half-written records, but do not prevent stale edits from overwriting committed changes. Conflict handling remains an open design gap; see [Risks and Open Questions](15-risks-assumptions-and-open-questions.md). No merge or undo UI is in scope. |
 | NFR-6 Access control | Not implemented in these three components. This design assumes the caller is already authorized. Flask does not add a second permission model. |
 | NFR-7 Personal data | First and last name are stored and shown because the requirements require them. No additional personal attributes. Handling follows the organization's data protection policy (detail in Security Design). |
 | NFR-8 Availability | Intended for normal business hours. No extra high-availability topology or uptime SLA in this release. |
@@ -144,13 +144,13 @@ Aligned with `docs/requirements-package/11-out-of-scope.md`:
 
 ## Related design documents
 
-- [02-tech-stack.md](02-tech-stack.md)
-- [01-solution-overview.md](01-solution-overview.md) (scaffold; not the source of these rules)
-- [04-db-design.md](04-db-design.md)
-- [05-backend-design.md](05-backend-design.md)
+- [01-technology-stack.md](01-technology-stack.md)
+- [00-solution-overview.md](00-solution-overview.md) (scaffold; not the source of these rules)
+- [05-database-design.md](05-database-design.md)
+- [04-backend-design.md](04-backend-design.md)
 - [06-api-design.md](06-api-design.md)
-- [08-frontend-design.md](08-frontend-design.md)
-- [09-security-design.md](09-security-design.md)
+- [03-frontend-design.md](03-frontend-design.md)
+- [08-security-design.md](08-security-design.md)
 
 ## Traceability
 

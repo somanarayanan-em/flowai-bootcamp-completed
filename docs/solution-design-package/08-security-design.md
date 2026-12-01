@@ -9,7 +9,7 @@ Record the access boundary for this capability. Do not design login, accounts, t
 
 ## Trust boundary
 
-<!-- The user is already authorized when they reach the tool. This solution does not manage sign-in. -->
+The user is assumed to be authorized before reaching the tool. This solution does not manage sign-in. The external mechanism must protect both the page and API; its provider, enforcement point, and deployment configuration are not yet specified.
 
 ## Authorization in this release
 
@@ -26,7 +26,7 @@ No additional role checks (FR-7).
 
 ## Personal data
 
-<!-- Employee names are personal information and shall be handled according to the organization's data protection policy (NFR-7). -->
+Employee names are personal information and must be handled according to the organization's data protection policy (NFR-7). Controls for storage, transport, diagnostics, and backups require deployment and policy decisions; they are not specified here.
 
 ## Out of this design
 
@@ -38,8 +38,8 @@ No additional role checks (FR-7).
 
 ## Related design documents
 
-- [03-solution-architecture.md](03-solution-architecture.md)
-- [05-backend-design.md](05-backend-design.md)
+- [02-solution-architecture.md](02-solution-architecture.md)
+- [04-backend-design.md](04-backend-design.md)
 
 ## Traceability
 

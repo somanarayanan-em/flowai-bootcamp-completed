@@ -1,7 +1,7 @@
 # API Design
 
 **Status:** Approved  
-**Source:** FR-1 through FR-6, UI-2 through UI-7, BR-1 through BR-8, [03-solution-architecture.md](03-solution-architecture.md)
+**Source:** FR-1 through FR-6, UI-2 through UI-7, BR-1 through BR-8, [02-solution-architecture.md](02-solution-architecture.md)
 
 ## Purpose
 
@@ -128,10 +128,10 @@ There is no `DELETE /employees/{id}`.
 
 ## Related design documents
 
-- [05-backend-design.md](05-backend-design.md)
-- [04-db-design.md](04-db-design.md)
-- [08-frontend-design.md](08-frontend-design.md)
-- [03-solution-architecture.md](03-solution-architecture.md)
+- [04-backend-design.md](04-backend-design.md)
+- [05-database-design.md](05-database-design.md)
+- [03-frontend-design.md](03-frontend-design.md)
+- [02-solution-architecture.md](02-solution-architecture.md)
 
 ## Traceability
 

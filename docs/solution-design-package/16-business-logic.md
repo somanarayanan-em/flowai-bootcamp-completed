@@ -125,8 +125,8 @@ No extra permission check on these operations (FR-7). Authorization to reach the
 ## Related design documents
 
 - [06-api-design.md](06-api-design.md)
-- [05-backend-design.md](05-backend-design.md)
-- [08-frontend-design.md](08-frontend-design.md)
+- [04-backend-design.md](04-backend-design.md)
+- [03-frontend-design.md](03-frontend-design.md)
 
 ## Traceability
 

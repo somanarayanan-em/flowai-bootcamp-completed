@@ -1,7 +1,7 @@
-# DB Design
+# Database Design
 
 **Status:** Approved  
-**Source:** `docs/requirements-package/04-data-requirements.md`, `07-business-rules-validation.md`, NFR-4, NFR-5, [03-solution-architecture.md](03-solution-architecture.md)
+**Source:** `docs/requirements-package/04-data-requirements.md`, `07-business-rules-validation.md`, NFR-4, NFR-5, [02-solution-architecture.md](02-solution-architecture.md)
 
 ## Purpose
 
@@ -69,9 +69,9 @@ There is no second table. There are no audit, version, email, or department fiel
 
 ## Related design documents
 
-- [05-backend-design.md](05-backend-design.md)
+- [04-backend-design.md](04-backend-design.md)
 - [06-api-design.md](06-api-design.md)
-- [03-solution-architecture.md](03-solution-architecture.md)
+- [02-solution-architecture.md](02-solution-architecture.md)
 
 ## Traceability
 

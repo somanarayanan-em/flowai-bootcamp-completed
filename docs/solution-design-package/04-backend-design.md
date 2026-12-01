@@ -1,11 +1,11 @@
 # Backend Design
 
 **Status:** Approved  
-**Source:** `docs/requirements-package/05-functional-requirements.md`, `07-business-rules-validation.md`, NFR-4–NFR-6, [03-solution-architecture.md](03-solution-architecture.md), [04-db-design.md](04-db-design.md)
+**Source:** `docs/requirements-package/05-functional-requirements.md`, `07-business-rules-validation.md`, NFR-4–NFR-6, [02-solution-architecture.md](02-solution-architecture.md), [05-database-design.md](05-database-design.md)
 
 ## Purpose
 
-What Flask does for list, create, edit, activate, and deactivate. HTTP paths and JSON are in [06-api-design.md](06-api-design.md). The table is in [04-db-design.md](04-db-design.md).
+What Flask does for list, create, edit, activate, and deactivate. HTTP paths and JSON are in [06-api-design.md](06-api-design.md). The table is in [05-database-design.md](05-database-design.md).
 
 Flask validates names, assigns employee ID at create, writes SQLite, and reports success only after commit. It does not store a selected employee, check roles, or delete rows.
 
@@ -74,10 +74,10 @@ Anyone who can use the tool can list, create, edit, activate, and deactivate (FR
 
 ## Related design documents
 
-- [04-db-design.md](04-db-design.md)
+- [05-database-design.md](05-database-design.md)
 - [06-api-design.md](06-api-design.md)
-- [07-business-logic.md](07-business-logic.md)
-- [03-solution-architecture.md](03-solution-architecture.md)
+- [16-business-logic.md](16-business-logic.md)
+- [02-solution-architecture.md](02-solution-architecture.md)
 
 ## Traceability
 

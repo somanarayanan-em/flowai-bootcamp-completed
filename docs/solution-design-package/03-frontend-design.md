@@ -1,13 +1,13 @@
 # Frontend Design
 
 **Status:** Approved  
-**Source:** `docs/requirements-package/06-ui-interaction-requirements.md`, `09-acceptance-criteria.md`, [06-api-design.md](06-api-design.md), [07-business-logic.md](07-business-logic.md)
+**Source:** `docs/requirements-package/06-ui-interaction-requirements.md`, `09-acceptance-criteria.md`, [06-api-design.md](06-api-design.md), [16-business-logic.md](16-business-logic.md)
 
 ## Purpose
 
 The React single page for maintaining employees. Richer layout and visual treatment are a product choice for this design. There are still **no other screens**, no branded design system, and **no interactions beyond UI-1 through UI-7**.
 
-Business rules in [07-business-logic.md](07-business-logic.md) still apply. Flask is the authority if the page and server disagree.
+Business rules in [16-business-logic.md](16-business-logic.md) still apply. Flask is the authority if the page and server disagree.
 
 ## Visual direction
 
@@ -117,7 +117,7 @@ The page does not add permission checks. Anyone who can open it can create, edit
 ## Related design documents
 
 - [06-api-design.md](06-api-design.md)
-- [07-business-logic.md](07-business-logic.md)
+- [16-business-logic.md](16-business-logic.md)
 
 ## Traceability
 
