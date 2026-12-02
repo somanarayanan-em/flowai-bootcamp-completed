@@ -1,4 +1,4 @@
-# Requirements Gaps Log
+# Requirements and Design Gaps
 
 **Status:** Logged for package gate  
 **Rule:** Log gaps. Do not guess. Do not invent scenarios that close open questions.

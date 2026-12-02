@@ -36,7 +36,7 @@ Requirements were not rewritten to fit the design.
 - [x] Scenarios come from requirements (and tagged design deltas), not from the app or code
 - [x] Every scenario has a CASE ID, Given/When/Then, and requirement traces
 - [x] [requirements-gaps.md](requirements-gaps.md) does not invent answers to open questions
-- [x] [coverage-check.md](coverage-check.md) has four case types or a written waiver per in-scope FR/AC
+- [x] [traceability-matrix.md](traceability-matrix.md) has four case types or a written waiver per in-scope FR/AC
 - [x] [dispositions.md](dispositions.md) sets automate / manual / out of scope with reasons
 - [x] No Pass 4 scripts are part of this gate
 - [x] Sign below when approved

@@ -37,7 +37,7 @@ Approved Automate (UI) CASE IDs have Playwright scripts that were human-reviewed
 3. Pilot first: CASE-LIST-002; then add the remaining UI CASE IDs in the same phase until all twelve are covered
 4. Stop for human review of each new script (or batch) before first run of that script
 5. Execute reviewed specs with `npx playwright test` (config starts Vite + Flask with `EMPLOYEE_DATABASE_PATH` temp DB)
-6. Record results per CASE ID in [run-results.md](../run-results.md)
+6. Record results per CASE ID in `run-results.md` in the `quality-execution` repository
 7. Log failures in [bugs-and-issues-log.md](../../project-control/bugs-and-issues-log.md); do not fix the app during the run
 8. Do not add Vitest / Testing Library as a required gate in this phase
 

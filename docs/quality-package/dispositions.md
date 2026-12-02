@@ -3,7 +3,7 @@
 **Status:** Updated for Playwright (CHG-001)  
 **Meanings:** **Automate (API)** = pytest against Flask / SQLite. **Automate (UI)** = Playwright against the React page. **Out of scope** = not tested in this release.
 
-Aligned with [solution-design-package/10-testing-strategy.md](../solution-design-package/10-testing-strategy.md).
+Aligned with [solution-design-package/10-testing-strategy.md](../solution-design-package/10-testing-strategy.md) and the [test strategy](test-strategy/).
 
 ## List and display
 

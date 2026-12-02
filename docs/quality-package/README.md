@@ -8,27 +8,35 @@ This package holds the QE test package and QE plan for the employee list capabil
 
 ## How to read this package
 
-1. Start with [test-strategy.md](test-strategy.md) for scope, case types, and what stays manual.
-2. Open scenario files under [scenarios/](scenarios/) by functional area.
-3. Check [requirements-gaps.md](requirements-gaps.md), [coverage-check.md](coverage-check.md), and [dispositions.md](dispositions.md).
-4. Package gate: [human-gate-notes.md](human-gate-notes.md).
-5. QE plan: [qe-plan.md](qe-plan.md) — agent pickup at [qe-phase-status.md](qe-phase-status.md).
-6. Plan gate: [qe-plan-gate-notes.md](qe-plan-gate-notes.md) before any Pass 4 script.
+1. Start with [test-strategy/](test-strategy/) for strategy topics.
+2. Open functional [test scenarios](scenarios/) by area.
+3. Check [requirements and design gaps](requirements-gaps.md), the [traceability matrix](traceability-matrix.md), [non-functional scenarios](nfr-scenarios/), and [integration and edge scenarios](integration-edge-scenarios.md).
+4. Review [dispositions.md](dispositions.md) for each CASE ID's execution approach.
+5. Package gate: [human-gate-notes.md](human-gate-notes.md).
+6. QE plan: [qe-plan.md](qe-plan.md) — agent pickup at [qe-phase-status.md](qe-phase-status.md).
+7. Plan gate: [qe-plan-gate-notes.md](qe-plan-gate-notes.md) before any Pass 4 script.
 
 Do not generate scripts from this package until the QE plan gate passes. Scripts come from approved scenarios, not from reading application code.
 
 ## Contents
 
-### Pass 1 + Pass 2 — Test package
+### Test strategy
 
 | Document | Purpose |
 |----------|---------|
-| [test-strategy.md](test-strategy.md) | Approach, in/out of scope, automation vs manual |
+| [test-strategy/](test-strategy/) | Strategy organized into the nine topics from the QE package outline |
+
+### Test package artifacts
+
+| Document | Purpose |
+|----------|---------|
 | [requirements-gaps.md](requirements-gaps.md) | Gaps and open questions; no guessing |
-| [coverage-check.md](coverage-check.md) | Four case types per in-scope FR/AC, or written reason |
+| [traceability-matrix.md](traceability-matrix.md) | Requirements-to-scenario coverage and case types |
 | [dispositions.md](dispositions.md) | Automate, manual, or out of scope per CASE ID |
 | [human-gate-notes.md](human-gate-notes.md) | Package gate approval record |
-| [scenarios/](scenarios/) | Given/When/Then scenarios by functional area |
+| [scenarios/](scenarios/) | Functional test scenarios by area |
+| [nfr-scenarios/](nfr-scenarios/) | Non-functional scenarios |
+| [integration-edge-scenarios.md](integration-edge-scenarios.md) | Index of design-derived API, data, and component edge scenarios |
 
 ### Pass 3 — QE plan
 

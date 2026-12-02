@@ -52,4 +52,4 @@
 ## Coverage note
 
 - **Negative:** Not applicable for “display list” alone — failure to load is not specified in requirements (GAP). No invented error CASE.
-- See [coverage-check.md](../coverage-check.md).
+- See the [traceability matrix](../traceability-matrix.md).

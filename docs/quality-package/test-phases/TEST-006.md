@@ -2,7 +2,7 @@
 
 **Plan:** [qe-plan.md](../qe-plan.md)  
 **Status:** [qe-phase-status.md](../qe-phase-status.md)  
-**Scenarios:** [persistence-concurrency.md](../scenarios/persistence-concurrency.md)
+**Scenarios:** [persistence-concurrency.md](../nfr-scenarios/persistence-concurrency.md)
 
 #### Phase Identity
 
@@ -25,7 +25,7 @@ Approved persistence and concurrency CASE IDs have generated pytest scripts that
 
 #### Plan
 
-1. Generate pytest coverage under `backend/tests/qe/` from CASE-PER-001 through CASE-PER-005 only — use [persistence-concurrency.md](../scenarios/persistence-concurrency.md)
+1. Generate pytest coverage under `backend/tests/qe/` from CASE-PER-001 through CASE-PER-005 only — use [persistence-concurrency.md](../nfr-scenarios/persistence-concurrency.md)
 2. Use a temporary SQLite file and a new Flask client on the same file where CASE-PER-001 requires restart/return behaviour
 3. For CASE-PER-003 and CASE-PER-004, use sequential overlapping write requests (sufficient per scenario)
 4. Stop for human review of every generated script before any run

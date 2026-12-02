@@ -1,4 +1,4 @@
-# Coverage Check
+# Requirements Traceability Matrix
 
 **Status:** Complete for package gate  
 **Rule:** Every in-scope FR and AC has all four case types (positive, negative, edge, alternate), or a written reason below.

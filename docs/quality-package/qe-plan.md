@@ -95,7 +95,7 @@ Decompose the approved test package into independently executable QE phases. Ord
 
 - [README.md](.) — test package index
 - [dispositions.md](dispositions.md)
-- [test-strategy.md](test-strategy.md)
+- [test-strategy/](test-strategy/)
 - [qe-plan-gate-notes.md](qe-plan-gate-notes.md)
 - [qe-phase-status.md](qe-phase-status.md)
 - [CANONICAL-PHASE-SHAPE.md](../student-resource-files/CANONICAL-PHASE-SHAPE.md)
