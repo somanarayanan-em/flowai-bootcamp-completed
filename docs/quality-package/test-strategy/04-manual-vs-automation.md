@@ -16,7 +16,7 @@ The current package has 36 Automate (API) CASE IDs and 12 Automate (UI) CASE IDs
 - File-backed persistence and the defined sequential-overlapping-write checks.
 - UI observables that cannot be established at the API level: single-page presentation, empty state with create available, selection and selection gating, create/edit form affordances, and visible outcome feedback.
 
-The exact CASE-to-TEST phase mapping is in [qe-plan.md](../qe-plan.md); automation scope must not be inferred from this summary.
+The exact CASE-to-TEST phase mapping is in the [test phase plan](../test-phase-plan.md); automation scope must not be inferred from this summary.
 
 ## Human activities are gates, not substitute manual coverage
 

@@ -1,7 +1,7 @@
 # Human Gate Notes — Test Package
 
 **Gate:** Package gate (after Pass 1 + Pass 2)  
-**Next pass after this gate:** Pass 3 QE plan (`TEST-XXX`) — drafted in [qe-plan.md](qe-plan.md); scripts still blocked until [qe-plan-gate-notes.md](qe-plan-gate-notes.md)
+**Next pass after this gate:** Pass 3 test phase plan (`TEST-XXX`) — drafted in [test-phase-plan.md](test-phase-plan.md); scripts still blocked until [qe-plan-gate-notes.md](qe-plan-gate-notes.md)
 
 ## Package status
 
@@ -19,7 +19,7 @@
 
 | Item | Reason |
 |------|--------|
-| Pass 3 QE plan and `TEST-XXX` phases | Drafted under [qe-plan.md](qe-plan.md); package gate still required formally |
+| Pass 3 test phase plan and `TEST-XXX` phases | Drafted under [test-phase-plan.md](test-phase-plan.md); package gate still required formally |
 | Pass 4 scripts, runs, and defect execution | Requires [qe-plan-gate-notes.md](qe-plan-gate-notes.md) |
 | Vitest / Testing Library frontend suite | Optional later; UI CASE IDs moved to Playwright (CHG-001) |
 | Closing open questions GAP-001–GAP-006 | Product decisions; QE does not guess |

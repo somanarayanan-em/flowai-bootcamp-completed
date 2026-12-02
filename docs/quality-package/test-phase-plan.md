@@ -1,4 +1,4 @@
-# QE Plan — Employee List Maintenance
+# Test Phase Plan — Employee List Maintenance
 
 **Status:** Ready for plan gate (Pass 3 draft complete) — pre–Pass 4 on this branch  
 **Shape:** Canonical SDLC Phase Shape (eight sections per TEST phase)  

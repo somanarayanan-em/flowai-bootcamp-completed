@@ -7,9 +7,9 @@
 
 | Field | Value |
 |-------|-------|
-| Plan path | [qe-plan.md](qe-plan.md) |
+| Plan path | [test-phase-plan.md](test-phase-plan.md) |
 | QE repository name | `employee-list-qe` (artifacts remain in this shared exercise repo) |
-| TEST phases | TEST-001 through TEST-007 in [qe-plan.md](qe-plan.md) |
+| TEST phases | TEST-001 through TEST-007 in [test-phase-plan.md](test-phase-plan.md) |
 | Progress tracker | [qe-phase-status.md](qe-phase-status.md) |
 | Drafted by | AI-assisted draft on branch `quality-package` |
 | Draft date | 2026-11-11 |
@@ -30,7 +30,7 @@
 
 - [x] QE repo name is recorded; files remain in the shared exercise repository
 - [x] TEST-001 is scaffolding only (no CASE scripts)
-- [x] Every Automate and Manual CASE ID appears in exactly one TEST phase ([qe-plan.md](qe-plan.md) map)
+- [x] Every Automate and Manual CASE ID appears in exactly one TEST phase ([test-phase-plan.md](test-phase-plan.md) map)
 - [x] Each TEST phase names Dev PHASE coverage and uses the eight-section canonical shape
 - [x] No script bodies were added as part of Pass 3
 - [x] Defects path points to [bugs-and-issues-log.md](../project-control/bugs-and-issues-log.md)

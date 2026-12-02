@@ -7,7 +7,7 @@
 | API / persistence integration | Flask routes operating on the real SQLite schema and temporary database | pytest Flask test client; exercise public HTTP routes and inspect response and resulting list/store state | CASE result, request, status/body assertions; persistence checks use a new client/connection to the same file |
 | Browser workflow | React single-page UI integrated with Flask and isolated SQLite | Playwright through the user-visible page; use the API only for deterministic setup where necessary, not to replace the UI action under test | CASE result and observable page state; verify selected target, action result, and refreshed list where specified |
 
-These levels correspond to [TEST-002–TEST-006](../qe-plan.md) for API/persistence and [TEST-007](../qe-plan.md) for UI. [TEST-001](../qe-plan.md) creates the QE harness and is not product-behavior coverage.
+These levels correspond to [TEST-002–TEST-006](../test-phase-plan.md) for API/persistence and [TEST-007](../test-phase-plan.md) for UI. [TEST-001](../test-phase-plan.md) creates the QE harness and is not product-behavior coverage.
 
 ## Execution approach
 

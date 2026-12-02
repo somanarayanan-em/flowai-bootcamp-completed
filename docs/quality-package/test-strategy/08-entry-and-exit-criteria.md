@@ -12,7 +12,7 @@ The test package is ready for its gate when:
 
 ## QE plan / script-generation gate
 
-The [QE plan gate](../qe-plan-gate-notes.md) must be approved before generating scripts. The plan must map each automated CASE ID to exactly one TEST phase, identify dependencies and the intended harness/environment, and state phase verification and evidence requirements. The recorded gate approval is the execution authority; a draft strategy is not itself approval.
+The [test phase plan gate](../qe-plan-gate-notes.md) must be approved before generating scripts. The plan must map each automated CASE ID to exactly one TEST phase, identify dependencies and the intended harness/environment, and state phase verification and evidence requirements. The recorded gate approval is the execution authority; a draft strategy is not itself approval.
 
 ## TEST phase entry
 
