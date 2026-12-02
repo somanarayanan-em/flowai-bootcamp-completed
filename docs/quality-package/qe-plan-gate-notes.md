@@ -9,7 +9,7 @@
 |-------|-------|
 | Plan path | [qe-plan.md](qe-plan.md) |
 | QE repository name | `employee-list-qe` (artifacts remain in this shared exercise repo) |
-| TEST phases | TEST-001 through TEST-007 under [test-phases/](test-phases/) |
+| TEST phases | TEST-001 through TEST-007 in [qe-plan.md](qe-plan.md) |
 | Progress tracker | [qe-phase-status.md](qe-phase-status.md) |
 | Drafted by | AI-assisted draft on branch `quality-package` |
 | Draft date | 2026-11-11 |

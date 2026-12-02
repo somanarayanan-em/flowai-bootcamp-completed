@@ -1,14 +1,21 @@
 # 05 — Test Audience and Roles
 
-## QE participants
+## Product actor and authorization boundary
 
-- **QE / test author:** derives scenarios from approved source documents and prepares scripts from approved CASE IDs.
-- **Human reviewer / approver:** reviews package and plan gates, and reviews scripts before execution as specified by the QE plan.
-- **Product or exercise owner:** resolves requirements questions and approves changes to test scope.
-- **Implementer:** addresses defects through the project workflow, outside the QE execution run.
+The product actor is any user already authorized to reach the tool. Once inside, that user can create, edit, activate, and deactivate; there is no in-app role differentiation. QE verifies this boundary through CASE-ACC-001 and CASE-ACC-002. It does not test identity proofing, authentication, authorization grant, or access denial because those belong to the external access-control system (FR-7, NFR-6).
 
-These are working responsibilities for this exercise, not a claim about a production organization chart.
+The requirements do not define separate employee, manager, administrator, or HR roles. Do not create test personas or role-specific expected results for them.
 
-## Product access assumption
+## QE responsibilities evidenced by this workflow
 
-Scenarios assume the user is already authorized to reach the tool. There is no in-app sign-in, role, or permission model in scope; authorization grant itself is not tested.
+| Responsibility | Test-package action |
+|----------------|---------------------|
+| Scenario author | Derive CASEs from requirements first and label design deltas |
+| Package approver | Approve the Pass 1/Pass 2 package gate |
+| QE plan approver | Approve the TEST-phase plan before script generation |
+| Script reviewer | Review generated scripts against their approved CASE before first execution |
+| QE executor | Run only the CASE IDs in the active TEST phase and record results |
+| Product/requirements owner | Resolve open questions or approve requirement changes; QE does not decide them |
+| Implementer / defect owner | Remediate logged defects outside the test run and provide a build for agreed retest |
+
+One person may perform more than one responsibility in this exercise; no segregation-of-duties rule or named organizational roles are specified. The responsibilities describe the required handoffs, not a staffing model.
